@@ -27,7 +27,7 @@ All lab work is organized into separate lab and task folders to make the reposit
 | Lab-02 | 4 | Completed |
 | Lab-03 | 4 | Completed |
 | Lab-04 | 4 | Completed |
-| Lab-05 | 3 | Completed |
+| Lab-05 | 2 | Completed |
 | Lab-06 | 3 | Completed |
 
 ## Repository Organization
